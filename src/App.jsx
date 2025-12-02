@@ -5,6 +5,8 @@ import Navbar from "./components/Navbar";
 import Example from "./components/Example";
 import ChatMockup from "./pages/ChatMockup";
 import Loader from "./components/Loader";
+import MenuSlider from "./components/MenuSlider";
+import Slider from "./components/Slider";
 
 export default function App() {
   const [loaded, setLoaded] = useState(false);
@@ -17,9 +19,10 @@ export default function App() {
           <Navbar />
           <div id="smooth-content">
             <Home />
+            <Slider/>
             {/* <USP /> */}
-            <Example />
-            {/* <ChatMockup/> */}
+            {/* <MenuSlider/> */}
+           
           </div>
         </div>
       )}
